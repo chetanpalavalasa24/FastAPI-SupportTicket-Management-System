@@ -2,23 +2,23 @@
 
 | Scenario ID | Executed | Screenshot filename | Log/Pytest evidence |
 |---|---|---|---|
-| P01 | Yes | Swagger_Screenshots/Positive/P01_Register.png | Logs/application.log: New user registered |
-| P02 | Yes | Swagger_Screenshots/Positive/P02_Login.png | Logs/application.log: Login successful |
-| P03 | Yes | Swagger_Screenshots/Positive/P03_UserDashboard.png | Logs/application.log: User dashboard/Profile accessed |
-| P04 | Yes | Swagger_Screenshots/Positive/P04_CreateTicket.png | Logs/application.log: Ticket created |
-| P05 | Yes | Swagger_Screenshots/Positive/P05_ViewOwnTickets.png | Logs/application.log: Tickets retrieved |
-| P06 | Yes | Swagger_Screenshots/Positive/P06_ViewTicket.png | Logs/application.log: Ticket retrieved |
-| P07 | Yes | Swagger_Screenshots/Positive/P07_PutTicket.png | Logs/application.log: Ticket updated using PUT |
-| P08 | Yes | Swagger_Screenshots/Positive/P08_PatchTicket.png | Logs/application.log: Ticket updated using PATCH |
-| P09 | Yes | Swagger_Screenshots/Positive/P09_DeleteOwnTicket.png | Logs/application.log: Ticket deleted |
-| P10 | Yes | Swagger_Screenshots/Positive/P10_Logout.png | Logs/application.log: Logout successful |
-| P11 | Yes | Swagger_Screenshots/Positive/P11_AdminLogin.png | Logs/application.log: Login successful |
-| P12 | Yes | Swagger_Screenshots/Positive/P12_AdminDashboard.png | Logs/application.log: Administrator dashboard accessed |
-| P13 | Yes | Swagger_Screenshots/Positive/P13_AdminUsers.png | Logs/application.log: Administrator retrieved users |
-| P14 | Yes | Swagger_Screenshots/Positive/P14_AdminTickets.png | Logs/application.log: Administrator retrieved all tickets |
-| P15 | Yes | Swagger_Screenshots/Positive/P15_AdminStatus.png | Logs/application.log: Administrator updated ticket |
-| P16 | Yes | Swagger_Screenshots/Positive/P16_AdminPriority.png | Logs/application.log: Administrator updated ticket |
-| P17 | Yes | Swagger_Screenshots/Positive/P17_AdminDelete.png | Logs/application.log: Ticket deleted by administrator |
+| P01 | Yes | Swagger_Screenshots/Positive/P01_Register.png | logs/application.log: New user registered |
+| P02 | Yes | Swagger_Screenshots/Positive/P02_Login.png | logs/application.log: Login successful |
+| P03 | Yes | Swagger_Screenshots/Positive/P03_UserDashboard.png | logs/application.log: User dashboard/Profile accessed |
+| P04 | Yes | Swagger_Screenshots/Positive/P04_CreateTicket.png | logs/application.log: Ticket created |
+| P05 | Yes | Swagger_Screenshots/Positive/P05_ViewOwnTickets.png | logs/application.log: Tickets retrieved |
+| P06 | Yes | Swagger_Screenshots/Positive/P06_ViewTicket.png | logs/application.log: Ticket retrieved |
+| P07 | Yes | Swagger_Screenshots/Positive/P07_PutTicket.png | logs/application.log: Ticket updated using PUT |
+| P08 | Yes | Swagger_Screenshots/Positive/P08_PatchTicket.png | logs/application.log: Ticket updated using PATCH |
+| P09 | Yes | Swagger_Screenshots/Positive/P09_DeleteOwnTicket.png | logs/application.log: Ticket deleted |
+| P10 | Yes | Swagger_Screenshots/Positive/P10_Logout.png | logs/application.log: Logout successful |
+| P11 | Yes | Swagger_Screenshots/Positive/P11_AdminLogin.png | logs/application.log: Login successful |
+| P12 | Yes | Swagger_Screenshots/Positive/P12_AdminDashboard.png | logs/application.log: Administrator dashboard accessed |
+| P13 | Yes | Swagger_Screenshots/Positive/P13_AdminUsers.png | logs/application.log: Administrator retrieved users |
+| P14 | Yes | Swagger_Screenshots/Positive/P14_AdminTickets.png | logs/application.log: Administrator retrieved all tickets |
+| P15 | Yes | Swagger_Screenshots/Positive/P15_AdminStatus.png | logs/application.log: Administrator updated ticket |
+| P16 | Yes | Swagger_Screenshots/Positive/P16_AdminPriority.png | logs/application.log: Administrator updated ticket |
+| P17 | Yes | Swagger_Screenshots/Positive/P17_AdminDelete.png | logs/application.log: Ticket deleted by administrator |
 | N01 | Yes | Swagger_Screenshots/Negative/N01_InvalidEmail.png | 422 validation; Pytest and validation log |
 | N02 | Yes | Swagger_Screenshots/Negative/N02_DuplicateEmail.png | 409 conflict; Registration failed log |
 | N03 | Yes | Swagger_Screenshots/Negative/N03_MissingFields.png | 422 validation; Request validation log |

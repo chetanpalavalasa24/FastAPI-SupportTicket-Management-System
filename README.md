@@ -219,7 +219,7 @@ The final evidence is organized at the project root:
 - `Swagger_Screenshots/Exceptions/` contains E01-E06.
 - `Pytest_Results/41_scenarios_results.txt` contains the 41-scenario output.
 - `Pytest_Results/41_scenarios_execution.png` contains the passed screenshot.
-- `Logs/application.log` contains timestamped application events.
+- `logs/application.log` contains timestamped application events.
 - `Scenario_Verification_Sheet.md` maps scenarios to evidence.
 - `Validity_Acceptance_Sheet.md` verifies final acceptance.
 - `Validity_Acceptance.png` is the validity evidence screenshot.
