@@ -39,5 +39,5 @@ not request JSON alone.
 
 ## Repository evidence
 
-- Final local commit: `25c729578ae57a0f7569d2ca5fab59a69729885c`
+- Final local commit: `9306f141b05d65ddf86db213a57d8ea0ab6326e9`
 - No remote URL was configured in this environment.
