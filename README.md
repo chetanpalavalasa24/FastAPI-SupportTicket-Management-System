@@ -1,10 +1,9 @@
 # Online Support Ticket Management System
 
-FastAPI application for registering users, authenticating sessions, managing
-support tickets, and providing administrator operations. This project contains
-two SQLAlchemy database tables, Swagger UI, session authentication, logging,
-in-memory caching, 41 mandatory scenarios, and additional Pytest and MagicMock
-tests.
+FastAPI application for registering users, logging in with session cookies,
+managing support tickets, and providing administrator operations. The project
+uses two SQLAlchemy tables, Pydantic validation, Swagger UI, logging, caching,
+Pytest, and unittest MagicMock tests.
 
 ## Start here
 
@@ -138,12 +137,13 @@ SupportTicketManagement/
 |-- seed_admin.py
 |-- tests/
 |-- logs/
-|-- Submission/
-|   |-- SourceCode/
-|   |-- Swagger_Screenshots/
-|   |-- Pytest_Results/
-|   |-- Logs/
-|   `-- Scenario_Verification_Sheet.md
+|-- Swagger_Screenshots/
+|   |-- Positive/
+|   |-- Negative/
+|   `-- Exceptions/
+|-- Pytest_Results/
+|-- Scenario_Verification_Sheet.md
+|-- Validity_Acceptance_Sheet.md
 |-- requirements.txt
 `-- README.md
 ```
@@ -205,46 +205,37 @@ application database.
 ```bash
 source venv/bin/activate
 pytest -q tests/test_all_41_scenarios.py -v
-pytest -v
 ```
 
-The first command produces the 41 mandatory scenario evidence. The second
-command produces the complete suite, including normal API and MagicMock tests.
+This command produces the 41 mandatory scenario evidence. It includes P01-P17,
+N01-N18, and E01-E06.
 
 ## Submission evidence
 
-The submission contains:
+The final evidence is organized at the project root:
 
-- `Submission/Pytest_Results/pytest_results.txt`
-- `Submission/Pytest_Results/41_scenarios_results.txt`
-- `Submission/Pytest_Results/41_scenarios_execution.png`
-- `Submission/Validity_Acceptance_Sheet.md`
-- `Submission/Validity_Acceptance.png`
-- `Submission/Scenario_Verification_Sheet.md`
-- `Submission/Swagger_Screenshots/`
-- `Submission/Logs/application.log`
-- `Submission/SourceCode/`
-- `Submission/README.md`
+- `Swagger_Screenshots/Positive/` contains P01-P17.
+- `Swagger_Screenshots/Negative/` contains N01-N18.
+- `Swagger_Screenshots/Exceptions/` contains E01-E06.
+- `Pytest_Results/41_scenarios_results.txt` contains the 41-scenario output.
+- `Pytest_Results/41_scenarios_execution.png` contains the passed screenshot.
+- `Logs/application.log` contains timestamped application events.
+- `Scenario_Verification_Sheet.md` maps scenarios to evidence.
+- `Validity_Acceptance_Sheet.md` verifies final acceptance.
+- `Validity_Acceptance.png` is the validity evidence screenshot.
 
 ## Git evidence
 
-The project is a local Git repository. The final submission commit is:
-
-```text
-9306f141b05d65ddf86db213a57d8ea0ab6326e9
-```
-
-No remote Git URL was configured in this environment. Create or add the
-participant's GitHub/GitLab remote before submission if an online repository
-URL is required.
+The project is a local Git repository. The final commit ID is reported after
+the cleanup commit. No remote Git URL was configured in this environment.
 
 ## Swagger screenshot evidence
 
 The required screenshot folders are:
 
-- `Submission/Swagger_Screenshots/Positive/` contains P01-P17.
-- `Submission/Swagger_Screenshots/Negative/` contains N01-N18.
-- `Submission/Swagger_Screenshots/Exceptions/` contains E01-E06.
+- `Swagger_Screenshots/Positive/` contains P01-P17.
+- `Swagger_Screenshots/Negative/` contains N01-N18.
+- `Swagger_Screenshots/Exceptions/` contains E01-E06.
 
 Each screenshot should contain the operation, request JSON where applicable,
 executed response body, and HTTP status code. The scenario verification sheet

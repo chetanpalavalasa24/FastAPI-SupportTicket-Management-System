@@ -47,7 +47,7 @@
 ## Test evidence
 
 - Full 41-scenario run: `Pytest_Results/41_scenarios_results.txt`
-- Full 36-test run: `Pytest_Results/pytest_results.txt`
+- 41-scenario execution screenshot: `Pytest_Results/41_scenarios_execution.png`
 - Scenario source: `tests/test_all_41_scenarios.py`
 - MagicMock source: `tests/test_mocking.py`
-- Complete application log: `Logs/application.log`
+- Complete application log: `logs/application.log`

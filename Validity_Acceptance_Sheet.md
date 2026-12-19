@@ -5,7 +5,6 @@
 | Evidence | Result | Acceptance |
 |---|---:|---|
 | Mandatory P01-P17, N01-N18, E01-E06 scenarios | 41/41 passed | Valid |
-| Complete normal API suite plus MagicMock tests | 77/77 passed | Valid |
 | Positive Swagger screenshots | 17/17 required files | Valid |
 | Negative Swagger screenshots | 18/18 required files | Valid |
 | Controlled exception screenshots | 6/6 required files | Valid |
@@ -39,5 +38,5 @@ not request JSON alone.
 
 ## Repository evidence
 
-- Final local commit: `9306f141b05d65ddf86db213a57d8ea0ab6326e9`
+- Final local commit is the HEAD returned by the final Git commit.
 - No remote URL was configured in this environment.
