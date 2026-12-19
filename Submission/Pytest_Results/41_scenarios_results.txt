@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.8.10, pytest-8.3.5, pluggy-1.5.0
+rootdir: /home/labuser/SupportTicketManagement
+configfile: pytest.ini
+plugins: anyio-4.5.2
+collected 41 items
+
+tests/test_all_41_scenarios.py ......................................... [100%]
+
+============================= 41 passed in 14.14s ==============================

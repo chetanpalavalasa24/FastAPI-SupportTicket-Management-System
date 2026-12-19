@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.8.10, pytest-8.3.5, pluggy-1.5.0
+rootdir: /home/labuser/SupportTicketManagement
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.5.2
+collected 77 items
+
+tests/test_admin.py .......                                              [  9%]
+tests/test_all_41_scenarios.py ......................................... [ 62%]
+                                                                         [ 62%]
+tests/test_auth.py ..........                                            [ 75%]
+tests/test_mocking.py ....                                               [ 80%]
+tests/test_tickets.py ...............                                    [100%]
+
+============================= 77 passed in 22.56s ==============================
