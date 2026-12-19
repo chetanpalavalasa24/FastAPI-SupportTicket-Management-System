@@ -11,6 +11,4 @@ htmlcov/
 *.sqlite
 *.sqlite3
 
-logs/*.log
-
 .vscode/
