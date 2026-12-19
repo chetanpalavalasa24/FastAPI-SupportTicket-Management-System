@@ -6110,3 +6110,330 @@ Traceback (most recent call last):
   File "/home/labuser/SupportTicketManagement/tests/test_all_41_scenarios.py", line 711, in failing_database_dependency
     raise RuntimeError("Controlled database session failure")
 RuntimeError: Controlled database session failure
+2026-12-19 12:17:43,722 - INFO - New user registered: user_id=1
+2026-12-19 12:17:43,948 - INFO - New user registered: user_id=1
+2026-12-19 12:17:44,175 - INFO - Login successful: user_id=1
+2026-12-19 12:17:44,314 - INFO - New user registered: user_id=1
+2026-12-19 12:17:44,454 - INFO - Login successful: user_id=1
+2026-12-19 12:17:44,478 - INFO - User dashboard accessed: user_id=1
+2026-12-19 12:17:44,651 - INFO - New user registered: user_id=1
+2026-12-19 12:17:44,776 - INFO - Login successful: user_id=1
+2026-12-19 12:17:44,790 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:44,952 - INFO - New user registered: user_id=1
+2026-12-19 12:17:45,115 - INFO - Login successful: user_id=1
+2026-12-19 12:17:45,126 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:45,135 - INFO - Tickets retrieved from database: user_id=1
+2026-12-19 12:17:45,313 - INFO - New user registered: user_id=1
+2026-12-19 12:17:45,514 - INFO - Login successful: user_id=1
+2026-12-19 12:17:45,525 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:45,534 - INFO - Ticket retrieved: ticket_id=1 user_id=1
+2026-12-19 12:17:45,759 - INFO - New user registered: user_id=1
+2026-12-19 12:17:46,145 - INFO - Login successful: user_id=1
+2026-12-19 12:17:46,156 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:46,168 - INFO - Ticket updated using PUT: ticket_id=1
+2026-12-19 12:17:46,382 - INFO - New user registered: user_id=1
+2026-12-19 12:17:46,549 - INFO - Login successful: user_id=1
+2026-12-19 12:17:46,561 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:46,572 - INFO - Ticket updated using PATCH: ticket_id=1
+2026-12-19 12:17:46,758 - INFO - New user registered: user_id=1
+2026-12-19 12:17:46,897 - INFO - Login successful: user_id=1
+2026-12-19 12:17:46,907 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:46,915 - INFO - Ticket deleted: ticket_id=1
+2026-12-19 12:17:46,922 - WARNING - Ticket not found: ticket_id=1
+2026-12-19 12:17:46,923 - WARNING - HTTP client error: method=GET path=/tickets/1 status=404
+2026-12-19 12:17:47,117 - INFO - New user registered: user_id=1
+2026-12-19 12:17:47,269 - INFO - Login successful: user_id=1
+2026-12-19 12:17:47,275 - INFO - Logout successful: user_id=1
+2026-12-19 12:17:47,279 - WARNING - Unauthorized access: no valid session
+2026-12-19 12:17:47,280 - WARNING - HTTP client error: method=GET path=/dashboard status=401
+2026-12-19 12:17:47,625 - INFO - Login successful: user_id=1
+2026-12-19 12:17:47,631 - INFO - Profile accessed: user_id=1
+2026-12-19 12:17:47,929 - INFO - Login successful: user_id=1
+2026-12-19 12:17:47,946 - INFO - Administrator dashboard accessed: admin_id=1
+2026-12-19 12:17:48,273 - INFO - Login successful: user_id=1
+2026-12-19 12:17:48,283 - INFO - Administrator retrieved users: admin_id=1
+2026-12-19 12:17:48,471 - INFO - New user registered: user_id=1
+2026-12-19 12:17:48,641 - INFO - Login successful: user_id=1
+2026-12-19 12:17:48,651 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:48,655 - INFO - Logout successful: user_id=1
+2026-12-19 12:17:48,961 - INFO - Login successful: user_id=2
+2026-12-19 12:17:48,972 - INFO - Administrator retrieved all tickets: admin_id=2
+2026-12-19 12:17:49,153 - INFO - New user registered: user_id=1
+2026-12-19 12:17:49,291 - INFO - Login successful: user_id=1
+2026-12-19 12:17:49,302 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:49,309 - INFO - Logout successful: user_id=1
+2026-12-19 12:17:49,647 - INFO - Login successful: user_id=2
+2026-12-19 12:17:49,659 - INFO - Administrator updated ticket: admin_id=2 ticket_id=1
+2026-12-19 12:17:49,827 - INFO - New user registered: user_id=1
+2026-12-19 12:17:50,028 - INFO - Login successful: user_id=1
+2026-12-19 12:17:50,038 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:50,044 - INFO - Logout successful: user_id=1
+2026-12-19 12:17:50,348 - INFO - Login successful: user_id=2
+2026-12-19 12:17:50,360 - INFO - Administrator updated ticket: admin_id=2 ticket_id=1
+2026-12-19 12:17:50,550 - INFO - New user registered: user_id=1
+2026-12-19 12:17:50,686 - INFO - Login successful: user_id=1
+2026-12-19 12:17:50,695 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:50,701 - INFO - Logout successful: user_id=1
+2026-12-19 12:17:51,070 - INFO - Login successful: user_id=2
+2026-12-19 12:17:51,078 - INFO - Ticket deleted: ticket_id=1
+2026-12-19 12:17:51,085 - WARNING - Ticket not found: ticket_id=1
+2026-12-19 12:17:51,086 - WARNING - HTTP client error: method=GET path=/tickets/1 status=404
+2026-12-19 12:17:51,102 - WARNING - Request validation failed: method=POST path=/register
+2026-12-19 12:17:51,256 - INFO - New user registered: user_id=1
+2026-12-19 12:17:51,262 - WARNING - Registration failed: duplicate email
+2026-12-19 12:17:51,263 - WARNING - HTTP client error: method=POST path=/register status=409
+2026-12-19 12:17:51,281 - WARNING - Request validation failed: method=POST path=/register
+2026-12-19 12:17:51,489 - INFO - New user registered: user_id=1
+2026-12-19 12:17:51,631 - WARNING - Login failed: invalid credentials
+2026-12-19 12:17:51,632 - WARNING - HTTP client error: method=POST path=/login status=401
+2026-12-19 12:17:51,647 - WARNING - Login failed: invalid credentials
+2026-12-19 12:17:51,647 - WARNING - HTTP client error: method=POST path=/login status=401
+2026-12-19 12:17:51,659 - WARNING - Unauthorized access: no valid session
+2026-12-19 12:17:51,660 - WARNING - HTTP client error: method=GET path=/dashboard status=401
+2026-12-19 12:17:51,843 - INFO - New user registered: user_id=1
+2026-12-19 12:17:52,009 - INFO - Login successful: user_id=1
+2026-12-19 12:17:52,016 - WARNING - Forbidden administrator access: user_id=1
+2026-12-19 12:17:52,016 - WARNING - HTTP client error: method=GET path=/admin/dashboard status=403
+2026-12-19 12:17:52,175 - INFO - New user registered: user_id=1
+2026-12-19 12:17:52,358 - INFO - Login successful: user_id=1
+2026-12-19 12:17:52,368 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:52,373 - INFO - Logout successful: user_id=1
+2026-12-19 12:17:52,526 - INFO - New user registered: user_id=2
+2026-12-19 12:17:52,661 - INFO - Login successful: user_id=2
+2026-12-19 12:17:52,668 - WARNING - Forbidden ticket access: user_id=2 ticket_id=1
+2026-12-19 12:17:52,669 - WARNING - HTTP client error: method=GET path=/tickets/1 status=404
+2026-12-19 12:17:52,881 - INFO - New user registered: user_id=1
+2026-12-19 12:17:53,029 - INFO - Login successful: user_id=1
+2026-12-19 12:17:53,036 - WARNING - Request validation failed: method=POST path=/tickets
+2026-12-19 12:17:53,215 - INFO - New user registered: user_id=1
+2026-12-19 12:17:53,399 - INFO - Login successful: user_id=1
+2026-12-19 12:17:53,408 - WARNING - Request validation failed: method=POST path=/tickets
+2026-12-19 12:17:53,573 - INFO - New user registered: user_id=1
+2026-12-19 12:17:53,742 - INFO - Login successful: user_id=1
+2026-12-19 12:17:53,750 - WARNING - Request validation failed: method=POST path=/tickets
+2026-12-19 12:17:53,948 - INFO - New user registered: user_id=1
+2026-12-19 12:17:54,089 - INFO - Login successful: user_id=1
+2026-12-19 12:17:54,095 - WARNING - Ticket not found: ticket_id=999999
+2026-12-19 12:17:54,096 - WARNING - HTTP client error: method=GET path=/tickets/999999 status=404
+2026-12-19 12:17:54,309 - INFO - New user registered: user_id=1
+2026-12-19 12:17:54,451 - INFO - Login successful: user_id=1
+2026-12-19 12:17:54,459 - WARNING - Ticket not found: ticket_id=999999
+2026-12-19 12:17:54,460 - WARNING - HTTP client error: method=PUT path=/tickets/999999 status=404
+2026-12-19 12:17:54,631 - INFO - New user registered: user_id=1
+2026-12-19 12:17:54,816 - INFO - Login successful: user_id=1
+2026-12-19 12:17:54,825 - WARNING - Ticket not found: ticket_id=999999
+2026-12-19 12:17:54,825 - WARNING - HTTP client error: method=DELETE path=/tickets/999999 status=404
+2026-12-19 12:17:54,991 - INFO - New user registered: user_id=1
+2026-12-19 12:17:55,152 - INFO - Login successful: user_id=1
+2026-12-19 12:17:55,165 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:55,172 - WARNING - Request validation failed: method=PUT path=/tickets/1
+2026-12-19 12:17:55,379 - INFO - New user registered: user_id=1
+2026-12-19 12:17:55,525 - INFO - Login successful: user_id=1
+2026-12-19 12:17:55,531 - INFO - Logout successful: user_id=1
+2026-12-19 12:17:55,535 - WARNING - Unauthorized access: no valid session
+2026-12-19 12:17:55,536 - WARNING - HTTP client error: method=GET path=/dashboard status=401
+2026-12-19 12:17:55,764 - INFO - New user registered: user_id=1
+2026-12-19 12:17:55,910 - INFO - Login successful: user_id=1
+2026-12-19 12:17:55,919 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:55,940 - WARNING - Forbidden administrator access: user_id=1
+2026-12-19 12:17:55,940 - WARNING - HTTP client error: method=PATCH path=/admin/tickets/1 status=403
+2026-12-19 12:17:55,984 - WARNING - Request validation failed: method=POST path=/register
+2026-12-19 12:17:56,360 - INFO - New user registered: user_id=1
+2026-12-19 12:17:56,583 - INFO - Login successful: user_id=1
+2026-12-19 12:17:56,590 - ERROR - Database failure during ticket creation
+Traceback (most recent call last):
+  File "/home/labuser/SupportTicketManagement/main.py", line 441, in create_support_ticket
+    ticket = create_ticket(
+  File "/home/labuser/SupportTicketManagement/tests/test_all_41_scenarios.py", line 587, in failing_create
+    raise database_failure()
+sqlalchemy.exc.OperationalError: (builtins.Exception) Controlled database failure
+[SQL: CONTROLLED TEST OPERATION]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-12-19 12:17:56,592 - ERROR - HTTP server error: method=POST path=/tickets status=500
+2026-12-19 12:17:56,774 - INFO - New user registered: user_id=1
+2026-12-19 12:17:56,967 - INFO - Login successful: user_id=1
+2026-12-19 12:17:56,973 - ERROR - Database failure during ticket retrieval
+Traceback (most recent call last):
+  File "/home/labuser/SupportTicketManagement/main.py", line 549, in get_support_ticket
+    ticket = get_authorized_ticket(
+  File "/home/labuser/SupportTicketManagement/main.py", line 391, in get_authorized_ticket
+    ticket = get_ticket_by_id(db, ticket_id)
+  File "/home/labuser/SupportTicketManagement/tests/test_all_41_scenarios.py", line 611, in failing_retrieve
+    raise database_failure()
+sqlalchemy.exc.OperationalError: (builtins.Exception) Controlled database failure
+[SQL: CONTROLLED TEST OPERATION]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-12-19 12:17:56,974 - ERROR - HTTP server error: method=GET path=/tickets/1 status=500
+2026-12-19 12:17:57,138 - INFO - New user registered: user_id=1
+2026-12-19 12:17:57,307 - INFO - Login successful: user_id=1
+2026-12-19 12:17:57,318 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:57,330 - ERROR - Unexpected application exception: method=PUT path=/tickets/1
+Traceback (most recent call last):
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/middleware/errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/middleware/sessions.py", line 85, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 318, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/concurrency.py", line 37, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/anyio/to_thread.py", line 56, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 2364, in run_sync_in_worker_thread
+    return await future
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 864, in run
+    result = context.run(func, *args)
+  File "/home/labuser/SupportTicketManagement/main.py", line 601, in put_support_ticket
+    updated_ticket = update_ticket(
+  File "/home/labuser/SupportTicketManagement/tests/test_all_41_scenarios.py", line 633, in failing_update
+    raise RuntimeError("Controlled update failure")
+RuntimeError: Controlled update failure
+2026-12-19 12:17:57,530 - INFO - New user registered: user_id=1
+2026-12-19 12:17:57,671 - INFO - Login successful: user_id=1
+2026-12-19 12:17:57,680 - INFO - Ticket created: ticket_id=1 user_id=1
+2026-12-19 12:17:57,690 - ERROR - Unexpected application exception: method=DELETE path=/tickets/1
+Traceback (most recent call last):
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/middleware/errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/middleware/sessions.py", line 85, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 318, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/concurrency.py", line 37, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/anyio/to_thread.py", line 56, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 2364, in run_sync_in_worker_thread
+    return await future
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 864, in run
+    result = context.run(func, *args)
+  File "/home/labuser/SupportTicketManagement/main.py", line 730, in delete_support_ticket
+    delete_ticket(
+  File "/home/labuser/SupportTicketManagement/tests/test_all_41_scenarios.py", line 661, in failing_delete
+    raise RuntimeError("Controlled deletion failure")
+RuntimeError: Controlled deletion failure
+2026-12-19 12:17:57,908 - INFO - New user registered: user_id=1
+2026-12-19 12:17:58,050 - INFO - Login successful: user_id=1
+2026-12-19 12:17:58,057 - ERROR - Database failure during ticket retrieval
+Traceback (most recent call last):
+  File "/home/labuser/SupportTicketManagement/main.py", line 549, in get_support_ticket
+    ticket = get_authorized_ticket(
+  File "/home/labuser/SupportTicketManagement/main.py", line 391, in get_authorized_ticket
+    ticket = get_ticket_by_id(db, ticket_id)
+  File "/usr/lib/python3.8/unittest/mock.py", line 1081, in __call__
+    return self._mock_call(*args, **kwargs)
+  File "/usr/lib/python3.8/unittest/mock.py", line 1085, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+  File "/usr/lib/python3.8/unittest/mock.py", line 1140, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.OperationalError: (builtins.Exception) Controlled database failure
+[SQL: CONTROLLED TEST OPERATION]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-12-19 12:17:58,058 - ERROR - HTTP server error: method=GET path=/tickets/1 status=500
+2026-12-19 12:17:58,233 - INFO - New user registered: user_id=1
+2026-12-19 12:17:58,427 - INFO - Login successful: user_id=1
+2026-12-19 12:17:58,434 - ERROR - Unexpected application exception: method=GET path=/dashboard
+Traceback (most recent call last):
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/middleware/errors.py", line 165, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/middleware/sessions.py", line 85, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 120, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 106, in app
+    response = await f(request)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/routing.py", line 420, in app
+    solved_result = await solve_dependencies(
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/dependencies/utils.py", line 668, in solve_dependencies
+    solved = await _solve_generator(
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/dependencies/utils.py", line 582, in _solve_generator
+    return await stack.enter_async_context(cm)
+  File "/usr/lib/python3.8/contextlib.py", line 568, in enter_async_context
+    result = await _cm_type.__aenter__(cm)
+  File "/usr/lib/python3.8/contextlib.py", line 171, in __aenter__
+    return await self.gen.__anext__()
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/concurrency.py", line 35, in contextmanager_in_threadpool
+    raise e
+  File "/usr/lib/python3.8/contextlib.py", line 131, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/fastapi/concurrency.py", line 27, in contextmanager_in_threadpool
+    yield await run_in_threadpool(cm.__enter__)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/starlette/concurrency.py", line 37, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/anyio/to_thread.py", line 56, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 2364, in run_sync_in_worker_thread
+    return await future
+  File "/home/labuser/SupportTicketManagement/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 864, in run
+    result = context.run(func, *args)
+  File "/usr/lib/python3.8/contextlib.py", line 113, in __enter__
+    return next(self.gen)
+  File "/home/labuser/SupportTicketManagement/tests/test_all_41_scenarios.py", line 711, in failing_database_dependency
+    raise RuntimeError("Controlled database session failure")
+RuntimeError: Controlled database session failure
