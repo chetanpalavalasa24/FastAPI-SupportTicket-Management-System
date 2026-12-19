@@ -36,3 +36,8 @@ A valid screenshot must show:
 
 The assignment explicitly requires the screenshot to show the executed response,
 not request JSON alone.
+
+## Repository evidence
+
+- Final local commit: `25c729578ae57a0f7569d2ca5fab59a69729885c`
+- No remote URL was configured in this environment.

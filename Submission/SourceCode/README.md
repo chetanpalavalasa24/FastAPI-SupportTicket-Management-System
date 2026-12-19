@@ -226,6 +226,18 @@ The submission contains:
 - `Submission/SourceCode/`
 - `Submission/README.md`
 
+## Git evidence
+
+The project is a local Git repository. The final submission commit is:
+
+```text
+25c729578ae57a0f7569d2ca5fab59a69729885c
+```
+
+No remote Git URL was configured in this environment. Create or add the
+participant's GitHub/GitLab remote before submission if an online repository
+URL is required.
+
 ## Swagger screenshot evidence
 
 The required screenshot folders are:
